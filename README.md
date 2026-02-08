@@ -2,7 +2,7 @@
 
 To start this application first you can get this repo code using below url
 
-git clone https://github.com/MithunTechnologiesDevOps/nodejs-app-mss.git
+git clone https://github.com/Anand-DevOps-Tech/nodejs-app.git
 
 cd nodejs-app-mss
 
